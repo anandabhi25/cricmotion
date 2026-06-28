@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/data.ts","./src/main.tsx","./src/storage.ts","./src/vite-env.d.ts","./src/auth/authprovider.tsx","./src/auth/requireauth.tsx","./src/lib/cricmotionapi.ts","./src/lib/supabase.ts"],"version":"5.9.3"}
